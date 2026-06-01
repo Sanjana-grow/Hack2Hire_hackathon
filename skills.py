@@ -1,0 +1,25 @@
+TECH_SKILLS = [
+
+    "Python",
+    "Java",
+    "C++",
+    "SQL",
+    "FastAPI",
+    "Django",
+    "Flask",
+    "Machine Learning",
+    "Deep Learning",
+    "Docker",
+    "AWS",
+    "Azure",
+    "Git",
+    "REST API",
+    "Data Structures",
+    "Algorithms",
+    "Pandas",
+    "NumPy",
+    "TensorFlow",
+    "PyTorch",
+    "React",
+    "Node.js"
+]
