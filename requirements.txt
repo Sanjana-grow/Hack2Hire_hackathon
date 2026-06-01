@@ -3,8 +3,7 @@ pypdf
 sentence-transformers
 scikit-learn
 bcrypt
-SpeechRecognition
 google-generativeai
 python-dotenv
 numpy
-pyttsx3
+streamlit-mic-recorder
